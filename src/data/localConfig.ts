@@ -5,7 +5,6 @@ export interface BundledServer extends Omit<MCPServer, 'id' | 'createdAt' | 'arc
   id: string
 }
 
-// 公共版本不预置任何个人服务器、路径或管理凭证。
 export const bundledLocalServers: BundledServer[] = []
 
 /** 通用 mcp.json（mcpServers 格式）解析，供“手动导入”使用 */

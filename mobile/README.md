@@ -64,6 +64,12 @@ Android 构建需要 JDK 17 和 Android SDK。用本机工具链设置 JAVA_HOME
 
     flutter build apk --debug
 
+macOS 上使用 Xcode 和 CocoaPods 构建 iOS 模拟器版本。
+
+    flutter build ios --debug --simulator
+    flutter devices
+    flutter run -d <device-id>
+
 桌面端的 scripts/e2e-mobile-pairing.mjs 可用于本地联调。请仅使用合成测试数据，不要提交配对令牌或设备记录。
 
 ## 目录

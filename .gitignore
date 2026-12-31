@@ -8,3 +8,15 @@ release-*/
 test-results
 playwright-report
 .e2e-profile-*
+
+# Keep private configuration and release credentials outside public snapshots.
+.env
+.env.*
+*.pem
+*.p8
+*.p12
+*.pfx
+*.key
+build/signing/
+mcp.json
+pairing.json

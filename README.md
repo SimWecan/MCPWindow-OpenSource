@@ -5,6 +5,8 @@
 <a id="zh"></a>
 ## 简体中文
 
+[产品页](https://software.terrafin.top/mcpwindow.html)
+
 > **对公发布与隐私声明**
 >
 > 仅在确认发布新版本时统一更新本仓库。严禁公开个人信息、私人邮箱、本机路径、内网与设备标识、服务器配置、配对信息、凭证及运行日志。发布前须审查源码、文档、图片元数据和 Git 历史。提交作者、提交者及附注标签创建者均须使用 GitHub noreply 邮箱。
@@ -113,6 +115,8 @@ MCPWindow/
 
 <a id="en"></a>
 ## English
+
+[Product page](https://software.terrafin.top/mcpwindow.html)
 
 MCPWindow is a desktop console for managing Model Context Protocol (MCP) servers on Windows, macOS and Linux. Connect multiple servers, monitor their health, manage local processes and control access by project or business partition.
 
